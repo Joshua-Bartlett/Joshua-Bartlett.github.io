@@ -1,0 +1,800 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A hobby site celebrating roller coasters, theme parks, and the thrill of the ride.">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <title>Roller Coasters ✦ What</title>
+    <style>
+        :root {
+            --forest: #173f2b;
+            --forest-light: #245b3d;
+            --orange: #f28c28;
+            --orange-light: #ffd09a;
+            --cream: #fff2dc;
+            --sand: #f1dfc1;
+            --ink: #20352a;
+            --card: #fff8ed;
+            --shadow: 0 12px 28px rgba(18, 43, 28, 0.16);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0 auto;
+            background: var(--cream);
+            color: var(--ink);
+            font-family: "Trebuchet MS", Arial, sans-serif;
+            line-height: 1.65;
+            max-width: 1200px;
+
+        }
+
+        header {
+            background: var(--forest);
+            color: var(--cream);
+            padding: 2rem 1.25rem 1.4rem;
+            border-bottom: 7px solid var(--orange);
+        }
+
+        .header-inner,
+        main,
+        footer {
+            width: min(1100px, 92%);
+            margin: 0 auto;
+        }
+
+        h1 {
+            margin: 0;
+            color: var(--orange-light);
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            line-height: 1.1;
+            letter-spacing: 0.02em;
+            font-family: Georgia, serif;
+        }
+
+        .tagline {
+            margin: 0.65rem 0 1.3rem;
+            max-width: 60ch;
+            color: var(--cream);
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.35rem 0.55rem;
+            padding-top: 0.8rem;
+            border-top: 1px solid rgba(255, 242, 220, 0.35);
+        }
+
+        nav a {
+            color: var(--cream);
+            font-weight: 700;
+            text-decoration: none;
+            padding: 0.35rem 0.55rem;
+            border-radius: 0.4rem;
+        }
+
+        nav a:hover,
+        nav a:focus-visible {
+            color: var(--forest);
+            background: var(--orange-light);
+            outline: 3px solid transparent;
+        }
+
+        nav .divider {
+            color: var(--orange);
+            font-weight: 800;
+            user-select: none;
+        }
+
+        nav a[aria-current="page"] {
+            background: var(--orange);
+            color: var(--forest);
+        }
+
+        main {
+            min-height: 60vh;
+            padding: 2rem 0 3rem;
+        }
+
+        main section {
+            display: none;
+            animation: fade-in 180ms ease-out;
+        }
+
+        main .active {
+            display: block;
+        }
+
+        @keyframes fade-in {
+            from {
+                opacity: 0;
+                transform: translateY(5px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h2 {
+            color: var(--forest);
+            font-size: clamp(1.7rem, 4vw, 2.5rem);
+            line-height: 1.2;
+            margin: 0 0 1rem;
+            padding-bottom: 0.55rem;
+            border-bottom: 4px solid var(--orange);
+        }
+
+        h3 {
+            color: var(--forest-light);
+            margin-top: 0;
+        }
+
+        .intro {
+            font-size: 1.12rem;
+            max-width: 72ch;
+        }
+
+        
+        .contentgrid {
+            display: grid;
+            grid-template-columns: 1fr 0.85fr;
+            gap: 1.2rem;
+            align-items: start;
+            margin: 1.4rem 0;
+        }
+
+        .text-boxes {
+            display: grid;
+            gap: 1.2rem;
+        }
+
+        .contentgrid figure {
+            margin: 0;
+        }
+
+        .contentgrid figure img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+        }
+
+        @media (max-width: 700px) {
+            .contentgrid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+
+        .card,
+        figure,
+        .callout {
+            margin: 0;
+            background: var(--card);
+            border: 1px solid #e7cda7;
+            border-radius: 0.9rem;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+
+        .card {
+            padding: 1.15rem;
+        }
+
+        figure img {
+            display: block;
+            width: 50%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            background: var(--sand);
+            margin: 0 auto;
+        }
+
+        figcaption {
+            padding: 0.8rem 1rem 0;
+            color: var(--forest);
+            font-weight: 700;
+        }
+
+        .image-note {
+            padding: 0 1rem 1rem;
+            margin: 0.45rem 0 0;
+            color: #536256;
+            font-size: 0.92rem;
+        }
+
+        .callout {
+            padding: 1rem 1.2rem;
+            border-left: 6px solid var(--orange);
+            margin: 1.25rem 0;
+        }
+
+        ul,
+        ol {
+            padding-left: 1.35rem;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+        }
+
+        footer {
+            padding: 1.5rem 0 2rem;
+            border-top: 3px solid var(--orange);
+            color: var(--forest);
+        }
+
+        footer a {
+            color: var(--forest-light);
+            font-weight: 700;
+            text-underline-offset: 0.2em;
+        }
+
+        footer a:hover,
+        footer a:focus-visible {
+            color: #9a4c00;
+        }
+
+        .footer-small {
+            font-size: 0.92rem;
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 1rem;
+            z-index: 10;
+            padding: 0.7rem;
+            background: var(--orange-light);
+            color: var(--forest);
+        }
+
+        .skip-link:focus {
+            top: 1rem;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            main section {
+                animation: none;
+            }
+        }
+    </style>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header>
+        <!-- Divs and spans are used to group content for styling and layout. -->
+        <!-- Classes and IDs are used to target specific elements for CSS styling and JavaScript functionality. -->
+        <div class="header-inner">
+            <h1>Roller Coasters</h1>
+
+            <p class="tagline">
+                A fan's guide to towering drops, smooth layouts,
+                and unforgettable theme-park days.
+            </p>
+
+            <nav aria-label="Hobby site navigation">
+                <a href="#what" data-section="what"
+                    aria-current="page">What</a>
+                <span class="divider" aria-hidden="true">✦</span>
+
+                <a href="#who" data-section="who">Who</a>
+                <span class="divider" aria-hidden="true">✦</span>
+
+                <a href="#when" data-section="when">When</a>
+                <span class="divider" aria-hidden="true">✦</span>
+
+                <a href="#where" data-section="where">Where</a>
+                <span class="divider" aria-hidden="true">✦</span>
+
+                <a href="#how" data-section="how">How</a>
+                <span class="divider" aria-hidden="true">✦</span>
+
+                <a href="#why" data-section="why">Why</a>
+                <span class="divider" aria-hidden="true">✦</span>
+
+                <a href="#ai-prompts" data-section="ai-prompts">
+                    AI Prompts
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- WHAT SECTION -->
+        <section id="what" class="active"
+            aria-labelledby="what-heading">
+
+            <h2 id="what-heading">
+                What: The Thrill of Roller Coasters
+            </h2>
+
+            <p class="intro">
+                Roller coasters combine engineering, storytelling,
+                speed, and excitement. From the first climb up a lift
+                hill to the final brake run, every part of a ride is
+                designed to create a distinct experience.
+            </p>
+
+            <div class="contentgrid">
+                <div class="text-boxes">
+                <article class="card">
+                    <h3>More Than a Big Drop</h3>
+                    <p>
+                        A memorable coaster balances forces, pacing,
+                        scenery, sound, and transitions. A ride does
+                        not need to be the tallest to deliver an
+                        exciting experience.
+                    </p>
+                </article>
+                <article class="card">
+                    <h3>Different Ride Styles</h3>
+                    <p>
+                        Wooden, steel, launched, inverted, and hybrid
+                        coasters each offer their own sensations and
+                        design possibilities.
+                    </p>
+                </article>
+                </div>
+
+                <figure>
+                    <img
+                        src="images/fury.jpeg"
+                        alt="Roller coaster track rising and dipping against the sky"
+                        width="1200"
+                        height="675">
+
+                    <figcaption>
+                        A coaster's layout shapes the entire ride
+                        experience.
+
+                        <p class="image-note">
+                        <em>
+                            Picture I took of Fury 325's unique "trebel clef" element
+                        </em>
+                    </p>
+                    </figcaption>
+
+                </figure>
+            </div>
+
+            <aside class="callout">
+                <strong>Start here:</strong> Explore the other
+                sections to learn who enjoys coasters, when to visit
+                parks, where to ride, and how enthusiasts plan a
+                great day.
+            </aside>
+        </section>
+
+        <!-- WHO SECTION -->
+        <section id="who" aria-labelledby="who-heading">
+            <h2 id="who-heading">
+                Who: The People Behind the Passion
+            </h2>
+
+            <p class="intro">
+                Roller coaster fans come from many backgrounds.
+                Some love the engineering, others collect ride
+                experiences, and many enjoy sharing a memorable day
+                with friends.
+            </p>
+
+            <div class="contentgrid">
+                <div class="text-boxes">
+                <article class="card">
+                    <h3>The Casual Rider</h3>
+                    <p>
+                        Casual riders may visit a park for a birthday,
+                        holiday, or fun day out and choose rides that
+                        match their comfort level.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>The Enthusiast</h3>
+                    <p>
+                        Enthusiasts go to the parks frequently and may compare layouts, track designs,
+                        restraint systems, ride forces, queue
+                        experiences, and how a coaster changes over time.
+                    </p>
+                </article>
+                </div>
+
+                <figure>
+                    <img
+                        src="images/arie.jpg"
+                        alt="Theme park guests enjoying a day together near a coaster"
+                        width="1200"
+                        height="675">
+
+                    <figcaption>
+                        
+                        <p class="image-note">
+                        <em>
+                            An Image of ArieForce One which is a ride that prevously belonged to Fun Spot America Atlanta but has been sold off to
+                            Six Flags following the closure of that park. Roller Coaster enthusiasts are keeping an eye on this one and trying to predict where it will go (hopefully Carowinds).
+                        </em>
+                    </p>
+                    </figcaption>
+
+                </figure>
+            </div>
+
+            <aside class="callout">
+                <strong>Community:</strong> Fan groups, park events,
+                ride reviews, and discussion forums let enthusiasts
+                trade tips and celebrate new attractions.
+            </aside>
+        </section>
+
+        <!-- WHEN SECTION -->
+        <section id="when" aria-labelledby="when-heading">
+            <h2 id="when-heading">
+                When: Choosing the Best Time to Visit
+            </h2>
+
+            <p class="intro">
+                The best time for a coaster trip depends on weather,
+                park hours, special events, and how busy the park is
+                likely to be.
+            </p>
+
+            <div class="contentgrid">
+                <div class="text-boxes">
+                <article class="card">
+                    <h3>Weekdays</h3>
+                    <p>
+                        When school is in session, some weekdays can
+                        be quieter than weekends. Check the park
+                        calendar because crowds vary by date.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Seasonal Events</h3>
+                    <p>
+                        Summer nights, fall festivals, and holiday
+                        events can add atmosphere, but they may also
+                        attract larger crowds or have different hours.
+                    </p>
+                </article>
+                </div>
+                <figure>
+                    <img
+                        src="images/winterfest.jpeg"
+                        alt="Roller coaster track silhouetted against a warm sunset"
+                        width="1200"
+                        height="675">
+
+                    <figcaption>
+                        
+                        <p class="image-note">
+                        <em>
+                            Carowinds Winterfest Event
+                        </em>
+                    </p>
+                    </figcaption>
+
+                </figure>
+            </div>
+
+            <aside class="callout">
+                <strong>Planning tip:</strong> Check official
+                operating calendars, weather forecasts, and event
+                schedules before buying tickets or traveling.
+            </aside>
+        </section>
+
+        <!-- WHERE SECTION -->
+        <section id="where" aria-labelledby="where-heading">
+            <h2 id="where-heading">
+                Where: Finding Great Places to Ride
+            </h2>
+
+            <p class="intro">
+                Coasters can be found across the world at large destination resorts and
+                regional amusement parks.
+            </p>
+
+            <div class="contentgrid">
+                <div class="text-boxes">
+                <article class="card">
+                    <h3>Regional Parks</h3>
+                    <p>
+                        Regional parks are useful for repeat visits
+                        because they may be close enough for a day
+                        trip or a season-pass visit. Example: Carowinds
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Destination Parks</h3>
+                    <p>
+                        Destination parks often combine themed areas,
+                        major attractions, shows, restaurants, and
+                        resort experiences. Example: Disney World + Universal
+                    </p>
+                </article>
+                </div>
+                <figure>
+                    <img
+                        src="images/destination_70.jpg"
+                        alt="A theme park skyline with roller coaster track weaving across the scene"
+                        width="1200"
+                        height="675">
+
+                    <figcaption>
+                        Magic Kingdom, Orlando Florida
+                        <p class="image-note">
+                        <em>
+                            The most recognizable destination park and the most visited theme park in the world.
+                        </em>
+                    </p>
+                    </figcaption>
+
+                </figure>
+            </div>
+
+            <aside class="callout">
+                <strong>Before you go:</strong> Confirm opening
+                dates, ride maintenance notices, accessibility
+                information, and transportation options on the
+                park's official website.
+            </aside>
+        </section>
+
+        <!-- HOW SECTION -->
+        <section id="how" aria-labelledby="how-heading">
+            <h2 id="how-heading">
+                How: Planning a Better Coaster Day
+            </h2>
+
+            <p class="intro">
+                A little preparation can make a park visit smoother
+                and help you spend more time enjoying rides instead
+                of solving logistics.
+            </p>
+
+            <div class="contentgrid">
+                <div class="text-boxes">
+                <article class="card">
+                    <h3>Make a Flexible Ride Plan</h3>
+                    <p>
+                        Choose a few priority attractions, check park
+                        hours, and leave room for meals, breaks,
+                        unexpected waits, and rides you discover
+                        along the way.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Pack Thoughtfully</h3>
+                    <p>
+                        Bring weather-appropriate clothing,
+                        comfortable shoes, and permitted essentials.
+                        Review park rules for bags, lockers, and
+                        loose articles.
+                    </p>
+                </article>
+                </div>
+                <figure>
+                    <img
+                        src="images/strike.jpg"
+                        alt="A visitor looking at a theme park map with roller coasters in the background"
+                        width="1200"
+                        height="675">
+
+                    <figcaption>
+                        
+                    <p class="image-note">
+                        <em>
+                            Copperhead Strike, Carowinds NC
+                        </em>
+                    </p>
+                    </figcaption>
+
+
+                </figure>
+            </div>
+
+            <aside class="callout">
+                <h3>Quick Checklist</h3>
+                <ul>
+                    <li>Check hours and weather.</li>
+                    <li>Charge your phone and review park rules.</li>
+                    <li>Stay hydrated, take breaks, and follow ride instructions.</li>
+                </ul>
+            </aside>
+        </section>
+
+        <!-- WHY SECTION -->
+        <section id="why" aria-labelledby="why-heading">
+            <h2 id="why-heading">
+                Why: What Makes Coasters Special?
+            </h2>
+
+            <p class="intro">
+                Roller coasters bring together anticipation,
+                movement, sound, scenery, and the satisfaction of
+                experiencing something memorable.
+            </p>
+
+            <div class="contentgrid">
+                <div class="text-boxes">
+                <article class="card">
+                    <h3>Engineering in Motion</h3>
+                    <p>
+                        Track geometry, trains, and braking systems
+                        turn a design into a ride that feels dynamic
+                        while operating within its intended safety
+                        systems.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>A Sense of Adventure</h3>
+                    <p>
+                        Climbing a lift hill builds anticipation.
+                        Drops, turns, airtime moments, and inversions
+                        create a sequence of sensations that riders
+                        remember and compare.
+                    </p>
+                </article>
+                </div>
+                <figure>
+                    <img
+                        src="images/fury3.png"
+                        alt="Close view of a steel roller coaster track curving through the air"
+                        width="600"
+                        height="675">
+
+                    <figcaption>
+                        
+                    <p class="image-note">
+                        <em>
+                            Fury 325, Carowinds NC
+                        </em>
+                    </p>
+                    </figcaption>
+
+                </figure>
+            </div>
+
+            <aside class="callout">
+                <strong>The best part:</strong> Different riders can
+                love the same coaster for different reasons—from
+                smoothness and speed to theming, history, or the
+                company they share it with.
+            </aside>
+        </section>
+
+        <!-- AI PROMPTS SECTION -->
+        <section id="ai-prompts" aria-labelledby="ai-heading">
+            <h2 id="ai-heading">AI Prompts: Documenting AI Assistance</h2>
+
+
+            <div class="contentgrid">
+                <div class="text-boxes">
+                <article class="card">
+                    <h3>Prompt Used</h3>
+                    <p>
+                        "Build a single file hobby page with seven switchable sections (What, Who, When, Where, How, Why, AI Prompts),
+                         an embedded stylesheet, and JavaScript so only one section shows at a time. Use a green and orange color scheme with 
+                         no Times New Roman, no default blue links, and no plain white background."
+                    </p>
+                    <p>
+                        This is the prompt I used to start the project but everything after that, I did myself.
+                    </p>
+                </article>
+
+                
+                </div>
+                <figure>
+                    <img
+                        src="images/tron.jpg"
+                        alt="Illustrative concept image of a roller coaster"
+                        width="1200"
+                        height="675">
+
+                    <figcaption>
+                        
+                    <p class="image-note">
+                        <em>
+                            Tron Lightcyle Run, Magic Kingdom
+                        </em>
+                    </p>
+                    </figcaption>
+
+                </figure>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            <strong>Roller Coasters</strong> ✦ A hobby site about
+            rides, parks, and the people who love them.
+        </p>
+        <p>
+            <a href="../">Back to the course site</a> ·
+            <i>Page Created By</i> <a href="../../joshuabartlettdesigns.com/index.html">Joshua Bartlett Designs </a> ©2026
+        </p>
+    </footer>
+
+    <script>
+        const navigationLinks = document.querySelectorAll(
+            "nav a[data-section]"
+        );
+        const sections = document.querySelectorAll("main section");
+
+        function showSection(sectionId, updateHistory = true) {
+            const target = document.getElementById(sectionId);
+
+            if (!target || !target.matches("main section")) {
+                return;
+            }
+
+            sections.forEach((section) => {
+                const isActive = section === target;
+                section.classList.toggle("active", isActive);
+                section.setAttribute("aria-hidden", String(!isActive));
+            });
+
+            navigationLinks.forEach((link) => {
+                if (link.dataset.section === sectionId) {
+                    link.setAttribute("aria-current", "page");
+                } else {
+                    link.removeAttribute("aria-current");
+                }
+            });
+
+            const heading = target.querySelector("h2");
+            const sectionName = heading
+    ? heading.textContent.trim()
+    : "What";
+
+document.title = `Roller Coasters ✦ ${sectionName}`;
+
+            document.title = `Roller Coasters ✦ ${sectionName}`;
+
+            if (updateHistory) {
+                history.replaceState(null, "", `#${sectionId}`);
+            }
+        }
+
+        navigationLinks.forEach((link) => {
+            link.addEventListener("click", (event) => {
+                event.preventDefault();
+                showSection(link.dataset.section);
+            });
+        });
+
+        const initialSection = window.location.hash.slice(1);
+        showSection(initialSection || "what", false);
+    </script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+</body>
+</html>
