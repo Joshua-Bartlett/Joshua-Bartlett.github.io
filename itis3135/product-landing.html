@@ -3,22 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product Landing</title>
-    <link rel="stylesheet" href="styles/coursestyles.css">
-    <link rel="icon" type="image/png" href="images/favicon2.png">
+
+    <title>Joshua Bartlett's Jolly Bee | ITIS3135 | Jolly Bee Honey</title>
+
+    <link rel="icon" href="images/favicon2.png">
+    <link rel="stylesheet" href="styles/default.css">
+
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
+
 <body>
 
-<div data-include="components/header.html"></div>
+    <!-- This div loads the shared header component. -->
+    <div data-include="components/header.html"></div>
 
-<div class="box">
-    <h2>Product Landing</h2>
-    <p>This page will contain my Product Landing page.</p>
-</div>
+    <div id="product-header">
+        <img id="product-logo" src="images/bee.png" alt="Jolly Bee logo">
 
-<div data-include="components/footer.html"></div>
 
-<script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
-<script src="scripts/HTMLInclude.min.js"></script>
+        <p>Bringing a Little Sweetness to Your Day!</p>
+    </div>
+
+    <main id="main-content">
+        <h2 class="product-title">Jolly Bee Honey</h2>
+        
+        <!--id-->
+        <section id="features" class="product-section">
+            <h3>Our Features</h3>
+
+            <div class="feature-container">
+                <div class="feature">
+                    <h3>Natural Ingredients</h3>
+                    <p>Our honey is made with natural ingredients and carefully collected for a delicious taste.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>Fresh and Delicious</h3>
+                    <p>Enjoy a naturally sweet flavor that works perfectly with your favorite foods and drinks.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>Bee Friendly</h3>
+                    <p>We believe in appreciating the bees that make this delicious product possible.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="demo" class="product-section">
+            <h3>Our Honey</h3>
+
+            <img src="images/bee.png" alt="Jolly Bee mascot" width="150">
+
+            <p>Our honey brings natural sweetness to your favorite foods and drinks.</p>
+        </section>
+
+        <section id="pricing" class="product-section">
+            <h3>Our Pricing</h3>
+
+            <div class="pricing-container">
+                <div class="price-option">
+                    <h3>Small Jar</h3>
+                    <p class="price">$5.99</p>
+                    <p>Perfect for trying something new.</p>
+                </div>
+
+                <div class="price-option">
+                    <h3>Medium Jar</h3>
+                    <p class="price">$9.99</p>
+                    <p>A great choice for everyday use.</p>
+                </div>
+
+                <div class="price-option">
+                    <h3>Large Jar</h3>
+                    <p class="price">$14.99</p>
+                    <p>More honey to enjoy and share.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="newsletter" class="product-section">
+            <h3>Stay in the Loop!</h3>
+
+            <p>Enter your email to receive updates about Jolly Bee Honey.</p>
+
+            <form id="form" action="https://www.freecodecamp.org/email-submit" method="post">
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email address"
+                    required>
+
+                <input type="submit" id="submit" value="Get Updates">
+            </form>
+        </section>
+
+    </main>
+
+    <!-- This div loads the shared footer component. -->
+    <div data-include="components/footer.html"></div>
+
+    <script src="scripts/HTMLInclude.min.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
 </body>
 </html>

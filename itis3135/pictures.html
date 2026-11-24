@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Joshua Bartlett's Jolly Bee | ITIS3135 | Everything Pictures</title>
+
+    <link rel="icon" href="images/favicon2.png">
+    <link rel="stylesheet" href="styles/default.css">
+
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div data-include="components/header.html"></div>
+
+    <main class="box">
+        <!--classes-->
+        <!--inline styles-->
+        <h2>Everything Pictures</h2>
+
+        <p>
+            This page explores digital images and how they are used on the web.
+            It demonstrates different image formats, image editing techniques,
+            resizing, image proportions, and the differences between original
+            and reduced image resolutions. Two photographs are used to
+            demonstrate how images can be manipulated and displayed in
+            different ways while maintaining or changing their proportions.
+        </p>
+
+        <!-- PEXELS PHOTOGRAPH SECTION -->
+        <section>
+            <h3>Demonstrating Image Manipulation with a Pexels Photograph</h3>
+
+            <p>
+                This photograph was selected from Pexels because of its visual
+                detail and color. It demonstrates how a high-resolution
+                photograph can be converted into different formats, resized,
+                and manipulated for use on the web. 
+            </p>
+
+            <article>
+                <h4>Original Image</h4>
+
+                <p>
+                    Click to open the original image in its original format:
+                    <a href="images/pexels-austin-sullivan-48171954-29603836.jpg" target="_blank" rel="noopener">
+                        Original Image (JPG)
+                    </a>
+                </p>
+
+                <p>
+                    <a href="images/pexels-austin-sullivan-48171954-29603836.gif" target="_blank" rel="noopener">
+                        Original Image as a GIF
+                    </a>
+                </p>
+
+                <p>
+                    <a href="images/gr@eys_cale.png" target="_blank" rel="noopener">
+                        Grayscale Image
+                    </a>
+                </p>
+
+                <p>
+                    <a href="images/black.jpg" target="_blank" rel="noopener">
+                        Black and White Image
+                    </a>
+                </p>
+
+                <figure class="pic">
+                    <img src="images/pexels-austin-sullivan-48171954-29603836.jpg"
+                        alt="Original photograph downloaded from Pexels"
+                        style="width: 300px; height: auto; ">
+                    <figcaption>Original high-resolution Pexels photograph.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Downsizing Images with CSS</h4>
+
+                <p>
+                    This image uses CSS to reduce its displayed dimensions
+                    while maintaining its original proportions and pixel
+                    resolution.
+                </p>
+
+                <figure class="pic">
+                    <img src="images/pexels-austin-sullivan-48171954-29603836.jpg"
+                        alt="Pexels photograph reduced in display size using CSS"
+                        style="width: 150px; height: auto;">
+                    <figcaption>Original image displayed at a smaller size using CSS.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Proper Reduction of Image with Editor</h4>
+
+                <p>
+                    This image was resized using an image editor to reduce its
+                    actual pixel dimensions while maintaining its original
+                    proportions.
+                </p>
+
+                <figure class="pic">
+                    <img src="images/small.jpg"
+                        alt="Pexels photograph properly resized using an image editor"
+                        style="width: 200px; height: auto;">
+                    <figcaption>Image properly resized using an image editor.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Improper Image Proportions with CSS</h4>
+
+                <p>
+                    These examples demonstrate how changing only one dimension
+                    of an image can stretch or compress it, resulting in
+                    incorrect proportions.
+                </p>
+
+                <figure class="pic">
+                    <img src="images/pexels-austin-sullivan-48171954-29603836.jpg"
+                        alt="Pexels photograph stretched horizontally"
+                        style="width: 600px; height: 268px;">
+                    <figcaption>Image with altered horizontal proportions.</figcaption>
+                </figure>
+
+                <figure class="pic">
+                    <img src="images/pexels-austin-sullivan-48171954-29603836.jpg"
+                        alt="Pexels photograph stretched further horizontally"
+                        style="width: 600px; height: 179px;">
+                    <figcaption>Image with further horizontal distortion.</figcaption>
+                </figure>
+
+                <figure class="pic">
+                    <img src="images/pexels-austin-sullivan-48171954-29603836.jpg"
+                        alt="Pexels photograph stretched vertically"
+                        style="width: 500px; height: 700px;">
+                    <figcaption>Image with altered vertical proportions.</figcaption>
+                </figure>
+
+                <figure class="pic">
+                    <img src="images/pexels-austin-sullivan-48171954-29603836.jpg"
+                        alt="Pexels photograph stretched further vertically"
+                        style="width: 400px; height: 800px;">
+                    <figcaption>Image with further vertical distortion.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Improper Enlarging with CSS</h4>
+
+                <p>
+                    These examples compare a properly resized image with a
+                    much smaller version that has been enlarged using CSS.
+                    The smaller image demonstrates how reducing the actual
+                    resolution can cause a noticeable loss of image quality.
+                </p>
+
+                <figure class="pic">
+                    <img src="images/pexels-austin-sullivan-48171954-29603836.jpg"
+                        alt="Properly resized Pexels photograph"
+                        style="width: 600px; height: auto;">
+                    <figcaption>Image resized to approximately 600 pixels wide.</figcaption>
+                </figure>
+
+                <figure class="pic">
+                    <img src="images/small.jpg"
+                        alt="Low-resolution Pexels photograph enlarged using CSS"
+                        style="width: 600px; height: auto;">
+                    <figcaption>Low-resolution image enlarged to the same display size.</figcaption>
+                </figure>
+            </article>
+        </section>
+
+        <hr>
+
+        <!-- PERSONAL GEOMETRY PHOTOGRAPH SECTION -->
+        <section>
+            <h3>Demonstrating Image Manipulation with a Personal Geometry Photograph</h3>
+
+            <p>
+                This photograph was taken personally and features a perfectly
+                square object alongside my hand. It demonstrates geometric proportions and how image
+                dimensions can affect the appearance of objects and people.
+                The photograph's dimensions, file size, and format will be
+                added after the image is taken.
+            </p>
+
+            <article>
+                <h4>Original Image</h4>
+
+                <p>
+                    Click to open the original image in its original format:
+                    <a href="images/cube.jpg" target="_blank" rel="noopener">
+                        Original Image (JPG)
+                    </a>
+                </p>
+
+                <p>
+                    <a href="images/cube.gif" target="_blank" rel="noopener">
+                        Original Image as a GIF
+                    </a>
+                </p>
+
+                <p>
+                    <a href="images/grayscale-image.png" target="_blank" rel="noopener">
+                        Grayscale Image
+                    </a>
+                </p>
+
+                <p>
+                    <a href="images/cube-modified.jpg" target="_blank" rel="noopener">
+                        Black and White Image
+                    </a>
+                </p>
+
+                <figure class="pic">
+                    <img src="images/cube.jpg"
+                        alt="Personal photograph featuring a geometric object"
+                        style="width: 400px; height: auto;">
+                    <figcaption>Original personal geometry photograph.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Downsizing Images with CSS</h4>
+
+                <p>
+                    This image uses CSS to reduce its displayed dimensions
+                    while maintaining its original proportions and pixel
+                    resolution.
+                </p>
+
+                <figure class="pic">
+                    <img src="images/cube.jpg"
+                        alt="Personal geometry photograph displayed at a smaller size"
+                        style="width: 150px; height: auto;">
+                    <figcaption>Original image displayed at a smaller size using CSS.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Proper Reduction of Image with Editor</h4>
+
+                <p>
+                    This image was resized using an image editor to reduce
+                    its actual pixel dimensions while maintaining its
+                    original proportions.
+                </p>
+
+                <figure class="pic">
+                    <img src="images/smallcube.jpg"
+                        alt="Personal geometry photograph properly resized using an image editor"
+                        style="width: 200px; height: auto;">
+                    <figcaption>Image properly resized using an image editor.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Improper Image Proportions with CSS</h4>
+
+                <p>
+                    These examples demonstrate how changing one dimension
+                    of an image can stretch or compress the original
+                    photograph.
+                </p>
+
+                <figure class="pic">
+                    <img src="images/cube.jpg"
+                        alt="Personal photograph stretched horizontally"
+                        style="width: 600px; height: 268px;">
+                    <figcaption>Image with altered horizontal proportions.</figcaption>
+                </figure>
+
+                <figure class="pic">
+                    <img src="images/cube.jpg"
+                        alt="Personal photograph stretched further horizontally"
+                        style="width: 600px; height: 179px;">
+                    <figcaption>Image with further horizontal distortion.</figcaption>
+                </figure>
+
+                <figure class="pic">
+                    <img src="images/cube.jpg"
+                        alt="Personal photograph stretched vertically"
+                        style="width: 500px; height: 800px;">
+                    <figcaption>Image with altered vertical proportions.</figcaption>
+                </figure>
+
+                <figure class="pic">
+                    <img src="images/cube.jpg"
+                        alt="Personal photograph stretched further vertically"
+                        style="width: 400px; height: 900px;">
+                    <figcaption>Image with further vertical distortion.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Improper Enlarging with CSS</h4>
+
+                <p>
+                    These examples compare a properly resized image with
+                    a much smaller version enlarged using CSS to demonstrate
+                    the effects of reduced image resolution.
+                </p>
+
+                <figure class="pic">
+                    <img src="images/cube.jpg"
+                        alt="Properly resized personal geometry photograph"
+                        style="width: 600px; height: auto;">
+                    <figcaption>Image resized to approximately 600 pixels wide.</figcaption>
+                </figure>
+
+                <figure class="pic">
+                    <img src="images/smallcube2.jpg"
+                        alt="Low-resolution personal geometry photograph enlarged using CSS"
+                        style="width: 600px; height: auto;">
+                    <figcaption>Low-resolution image enlarged to the same display size.</figcaption>
+                </figure>
+            </article>
+        </section>
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="scripts/HTMLInclude.min.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+</body>
+</html>

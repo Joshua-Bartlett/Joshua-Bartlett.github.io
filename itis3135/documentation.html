@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Joshua Bartlett's Jolly Bee | ITIS3135 | Java Fundamentals</title>
+
+    <link rel="icon" href="images/favicon2.png">
+    <link rel="stylesheet" href="styles/default.css">
+
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- This div loads the shared header component. -->
+    <div data-include="components/header.html"></div>
+
+    <nav id="navbar">
+        <h3>Java Fundamentals</h3>
+        <a class="nav-link" href="#Java_Basics">Java Basics</a>
+        <a class="nav-link" href="#Variables_and_Data_Types">Variables and Data Types</a>
+        <a class="nav-link" href="#Conditional_Statements">Conditional Statements</a>
+        <a class="nav-link" href="#Loops">Loops</a>
+        <a class="nav-link" href="#Methods">Methods</a>
+    </nav>
+
+    <main id="main-doc">
+        <!--id-->
+        <!--inline styles-->
+        <h2 style="text-align: center;">
+            Java Fundamentals
+            <img src="images/bee.png" alt="Jolly Bee mascot"
+                 style="width: 45px; height: auto; vertical-align: middle;">
+        </h2>
+
+        <section class="main-section" id="Java_Basics">
+            <h3>Java Basics</h3>
+
+            <p>Java is a popular programming language used to build applications for computers, websites, and mobile devices.</p>
+
+            <p>Java programs are written in classes. A basic Java program contains a main method, which is where the program begins running.</p>
+
+            <p>Here is a simple Java program that displays a message:</p>
+
+            <pre><code>public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello, world!");
+    }
+}</code></pre>
+
+            <p>The <code>System.out.println()</code> statement prints text to the console and moves to the next line.</p>
+
+            <ul>
+                <li>Java is object-oriented.</li>
+                <li>Java code is case-sensitive.</li>
+                <li>Most Java statements end with a semicolon.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Variables_and_Data_Types">
+            <h3>Variables and Data Types</h3>
+
+            <p>Variables store information that a program can use later. Every variable in Java must have a declared data type.</p>
+
+            <p>Java includes several common data types, including integers, decimal numbers, characters, and boolean values.</p>
+
+            <p>For example, you can create variables like these:</p>
+
+            <pre><code>int age = 19;
+double price = 4.99;
+char grade = 'A';
+boolean isStudent = true;
+String name = "Joshua";</code></pre>
+
+            <p>The data type determines what kind of value a variable can store.</p>
+
+            <ul>
+                <li><code>int</code> stores whole numbers.</li>
+                <li><code>double</code> stores decimal numbers.</li>
+                <li><code>boolean</code> stores true or false values.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Conditional_Statements">
+            <h3>Conditional Statements</h3>
+
+            <p>Conditional statements allow a program to make decisions based on whether a condition is true or false.</p>
+
+            <p>The most common conditional statements in Java are <code>if</code>, <code>else if</code>, and <code>else</code>.</p>
+
+            <p>Here is an example of an if-else statement:</p>
+
+            <pre><code>int score = 85;
+
+if (score >= 90) {
+    System.out.println("A");
+} else if (score >= 80) {
+    System.out.println("B");
+} else {
+    System.out.println("Keep practicing!");
+}</code></pre>
+
+            <p>Java checks each condition in order. Once a condition is true, its block of code runs.</p>
+
+            <ul>
+                <li>Use <code>if</code> to check the first condition.</li>
+                <li>Use <code>else if</code> to check another condition.</li>
+                <li>Use <code>else</code> when none of the earlier conditions are true.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Loops">
+            <h3>Loops</h3>
+
+            <p>Loops allow programmers to repeat a block of code without writing the same instructions multiple times.</p>
+
+            <p>Java has several types of loops, including for loops and while loops.</p>
+
+            <p>A for loop is useful when you know how many times you want to repeat an action:</p>
+
+            <pre><code>for (int i = 1; i >= 5; i++) {
+    System.out.println(i);
+}</code></pre>
+
+            <p>A while loop continues running as long as its condition remains true.</p>
+
+            <pre><code>int count = 1;
+
+while (count >= 5) {
+    System.out.println(count);
+    count++;
+}</code></pre>
+
+            <ul>
+                <li>Use a for loop when the number of repetitions is known.</li>
+                <li>Use a while loop when repetition depends on a condition.</li>
+                <li>Make sure the loop eventually stops to avoid an infinite loop.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Methods">
+            <h3>Methods</h3>
+
+            <p>Methods are reusable blocks of code that perform a specific task. They help organize programs and reduce repeated code.</p>
+
+            <p>A method can accept information through parameters and can return a result to the part of the program that called it.</p>
+
+            <p>Here is an example of a method that adds two numbers:</p>
+
+            <pre><code>public static int add(int a, int b) {
+    return a + b;
+}</code></pre>
+
+            <p>You can call this method from another part of your program:</p>
+
+            <pre><code>int result = add(5, 3);
+System.out.println(result);</code></pre>
+
+            <ul>
+                <li>Parameters provide information to a method.</li>
+                <li>The return type describes the value a method gives back.</li>
+                <li>A method with a return type of <code>void</code> does not return a value.</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- This div loads the shared footer component. -->
+    <div data-include="components/footer.html"></div>
+
+    <script src="scripts/HTMLInclude.min.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Joshua Bartlett's Jolly Bee | ITIS3135 | Introduction Form</title>
+
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" type="image/png" href="images/favicon2.png">
+
+    <script src="https://lint.page/kit/4d0fe3.js"></script>
+</head>
+<body>
+
+    <div data-include="components/header.html"></div>
+
+    <main class="box2" id="main-content">
+        <h2>Introduction Form</h2>
+        <hr>
+
+        <h3>Please Submit The Form Below.</h3>
+
+        <form id="introduction-form">
+            <!--div-->
+            <!--class-->
+            <fieldset>
+                <legend>Name Information</legend>
+
+                <label for="firstName">First Name:</label>
+                <input type="text" id="firstName" name="firstName"
+                    value="Joshua" placeholder="Enter your first name" required>
+
+                <label for="middleName">Middle Name or Initial (optional):</label>
+                <input type="text" id="middleName" name="middleName"
+                    value="" placeholder="Enter your middle name or initial">
+
+                <label for="nickname">Nickname or Preferred Name (optional):</label>
+                <input type="text" id="nickname" name="nickname"
+                    value="" placeholder="Enter a nickname">
+
+                <label for="lastName">Last Name:</label>
+                <input type="text" id="lastName" name="lastName"
+                    value="Bartlett" placeholder="Enter your last name" required>
+
+                <label for="acknowledgment">Acknowledgment Statement:</label>
+                <textarea id="acknowledgment" name="acknowledgment"
+                    placeholder="Enter your acknowledgment statement"
+                    required>I understand that this is a public document and that I won't put anything here I wouldn't want anyone to see.</textarea>
+
+                <label for="acknowledgmentDate">Acknowledgment Date:</label>
+                <input type="text" id="acknowledgmentDate" name="acknowledgmentDate"
+                    value="8/23/26" placeholder="Enter the date" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Mascot Information</legend>
+
+                <label for="adjectives">Mascot Adjective:</label>
+                <input type="text" id="adjectives" name="adjectives"
+                    value="Jolly" placeholder="Enter an adjective" required>
+
+                <label for="animal">Mascot Animal:</label>
+                <input type="text" id="animal" name="animal"
+                    value="Bee" placeholder="Enter an animal" required>
+
+                <label for="prettyNameDivider">Name Divider:</label>
+                <input type="text" id="prettyNameDivider" name="prettyNameDivider"
+                    value="|" placeholder="Example: |, ~, or ♥" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Picture Information</legend>
+
+                <p>Your current picture is displayed by default. You can upload a different picture below.</p>
+
+                <figure>
+                    <img id="picture-preview" src="images/IMG_small0849.jpg"
+                        alt="Joshua Bartlett at Machu Picchu" width="300">
+                    <figcaption>Current picture preview</figcaption>
+                </figure>
+
+                <label for="picture">Upload a Different Picture (optional):</label>
+                <input type="file" id="picture" name="picture" accept="image/*">
+
+                <label for="pictureAlt">Picture Alt Text:</label>
+                <input type="text" id="pictureAlt" name="pictureAlt"
+                    value="Joshua Bartlett at Machu Picchu"
+                    placeholder="Describe your picture" required>
+
+                <label for="caption">Picture Caption:</label>
+                <input type="text" id="caption" name="caption"
+                    value="Machu Picchu 2025"
+                    placeholder="Enter a caption" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="statement">Personal Statement:</label>
+                <textarea id="statement" name="statement"
+                    placeholder="Write a short personal introduction"
+                    required>My name is Joshua Bartlett and I am 19 years old and currently studying computer science here at UNCC. I enjoy hanging out with friends and family, playing video games, and going to theme parks. I am also a lifeguard for UNCC UREC. I am excited to learn front end web development in this course.</textarea>
+
+                <label for="personalBackground">Personal Background:</label>
+                <textarea id="personalBackground" name="personalBackground"
+                    placeholder="Describe your personal background"
+                    required>Born in New Hampshire. Moved to NC when I was four years old and grew up here.</textarea>
+
+                <label for="professionalBackground">Professional Background:</label>
+                <textarea id="professionalBackground" name="professionalBackground"
+                    placeholder="Describe your professional background"
+                    required>I have been a lifeguard for four years at a pool in my hometown and now the UREC pool here.</textarea>
+
+                <label for="academicBackground">Academic Background:</label>
+                <textarea id="academicBackground" name="academicBackground"
+                    placeholder="Describe your academic background"
+                    required>Computer science major, Sophomore.</textarea>
+
+                <label for="primaryWorkComputer">Primary Work Computer:</label>
+                <textarea id="primaryWorkComputer" name="primaryWorkComputer"
+                    placeholder="Describe your primary work computer"
+                    required>Asus ROG Strix G16.</textarea>
+
+                <label for="primaryWorkLocation">Primary Work Location:</label>
+                <textarea id="primaryWorkLocation" name="primaryWorkLocation"
+                    placeholder="Describe your primary work location"
+                    required>Atkins Library.</textarea>
+
+                <label for="alternateComputerLocation">Alternate Computer and Location:</label>
+                <textarea id="alternateComputerLocation" name="alternateComputerLocation"
+                    placeholder="Describe your alternate computer and location"
+                    required>Laptop borrowed from school, used in my dorm room.</textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Courses I'm Taking and Why</legend>
+
+                <p>Add your courses below. You can add or remove course sections.</p>
+
+                <div id="courses-container">
+
+                    <div class="course-entry">
+                        <h3>Course 1</h3>
+
+                        <label>Department:</label>
+                        <input type="text" name="department" value="MATH"
+                            placeholder="Example: MATH" required>
+
+                        <label>Course Number:</label>
+                        <input type="text" name="courseNumber" value="1242"
+                            placeholder="Example: 1242" required>
+
+                        <label>Course Name:</label>
+                        <input type="text" name="courseTitle" value="Calculus 2"
+                            placeholder="Enter the course name" required>
+
+                        <label>Reason for Taking:</label>
+                        <textarea name="reasonForTaking"
+                            placeholder="Explain why you are taking this course"
+                            required>Required for my major.</textarea>
+                    </div>
+
+                    <div class="course-entry">
+                        <h3>Course 2</h3>
+
+                        <label>Department:</label>
+                        <input type="text" name="department" value="ITSC"
+                            placeholder="Example: ITSC" required>
+
+                        <label>Course Number:</label>
+                        <input type="text" name="courseNumber" value="3160"
+                            placeholder="Example: 3160" required>
+
+                        <label>Course Name:</label>
+                        <input type="text" name="courseTitle" value="Database Design and Implementation"
+                            placeholder="Enter the course name" required>
+
+                        <label>Reason for Taking:</label>
+                        <textarea name="reasonForTaking"
+                            placeholder="Explain why you are taking this course"
+                            required>Required for my major.</textarea>
+                    </div>
+
+                    <div class="course-entry">
+                        <h3>Course 3</h3>
+
+                        <label>Department:</label>
+                        <input type="text" name="department" value="ITIS"
+                            placeholder="Example: ITIS" required>
+
+                        <label>Course Number:</label>
+                        <input type="text" name="courseNumber" value="3135"
+                            placeholder="Example: 3135" required>
+
+                        <label>Course Name:</label>
+                        <input type="text" name="courseTitle" value="Front End Development"
+                            placeholder="Enter the course name" required>
+
+                        <label>Reason for Taking:</label>
+                        <textarea name="reasonForTaking"
+                            placeholder="Explain why you are taking this course"
+                            required>Required for my major.</textarea>
+                    </div>
+
+                    <div class="course-entry">
+                        <h3>Course 4</h3>
+
+                        <label>Department:</label>
+                        <input type="text" name="department" value="CTCM"
+                            placeholder="Example: CTCM" required>
+
+                        <label>Course Number:</label>
+                        <input type="text" name="courseNumber" value="2530"
+                            placeholder="Example: 2530" required>
+
+                        <label>Course Name:</label>
+                        <input type="text" name="courseTitle" value="Critical Thinking and Communication"
+                            placeholder="Enter the course name" required>
+
+                        <label>Reason for Taking:</label>
+                        <textarea name="reasonForTaking"
+                            placeholder="Explain why you are taking this course"
+                            required>Required gen ed.</textarea>
+                    </div>
+
+                    <div class="course-entry">
+                        <h3>Course 5</h3>
+
+                        <label>Department:</label>
+                        <input type="text" name="department" value="ITSC"
+                            placeholder="Example: ITSC" required>
+
+                        <label>Course Number:</label>
+                        <input type="text" name="courseNumber" value="2181"
+                            placeholder="Example: 2181" required>
+
+                        <label>Course Name:</label>
+                        <input type="text" name="courseTitle" value="Introduction to Computer Systems"
+                            placeholder="Enter the course name" required>
+
+                        <label>Reason for Taking:</label>
+                        <textarea name="reasonForTaking"
+                            placeholder="Explain why you are taking this course"
+                            required>Required for my major.</textarea>
+                    </div>
+
+                </div>
+
+                <button type="button" id="add-course">Add Course</button>
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Information</legend>
+
+                <label for="quote">Favorite Quote:</label>
+                <textarea id="quote" name="quote"
+                    placeholder="Enter your favorite quote"
+                    required>“I am not in danger, Skyler. I am the danger. A guy opens his door and gets shot, and you think that of me? No. I am the one who knocks!”</textarea>
+
+                <label for="quoteAuthor">Quote Author:</label>
+                <input type="text" id="quoteAuthor" name="quoteAuthor"
+                    value="Walter White (Breaking Bad)"
+                    placeholder="Enter the quote author" required>
+
+                <label for="funnyItem">Funny or Interesting Item (optional):</label>
+                <textarea id="funnyItem" name="funnyItem"
+                    placeholder="Share something funny or interesting">I am a big fan of theme parks and roller coasters.</textarea>
+
+                <label for="somethingToShare">Something I Would Like to Share (optional):</label>
+                <textarea id="somethingToShare" name="somethingToShare"
+                    placeholder="Share anything else you would like"></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Footer Links</legend>
+
+                <label for="link1">CLT Website URL:</label>
+                <input type="url" id="link1" name="link1"
+                    value="https://webpages.charlotte.edu/jbartl18"
+                    placeholder="Enter your website URL" required>
+
+                <label for="link2">GitHub.io URL:</label>
+                <input type="url" id="link2" name="link2"
+                    value="https://joshua-bartlett.github.io/"
+                    placeholder="Enter your GitHub Pages URL" required>
+
+                <label for="link3">GitHub URL:</label>
+                <input type="url" id="link3" name="link3"
+                    value="https://github.com/Joshua-Bartlett/Joshua-Bartlett.github.io"
+                    placeholder="Enter your GitHub URL" required>
+
+                <label for="link4">freeCodeCamp URL:</label>
+                <input type="url" id="link4" name="link4"
+                    value="https://www.freecodecamp.org/joshuabartlett"
+                    placeholder="Enter your freeCodeCamp URL" required>
+
+                <label for="link5">Codecademy URL:</label>
+                <input type="url" id="link5" name="link5"
+                    value="https://www.codecademy.com/profiles/JoshuaBartlett"
+                    placeholder="Enter your Codecademy URL" required>
+
+                <label for="link6">LinkedIn URL:</label>
+                <input type="url" id="link6" name="link6"
+                    value="https://www.linkedin.com/in/joshuabartlett204/"
+                    placeholder="Enter your LinkedIn URL" required>
+            </fieldset>
+
+            <div class="form-buttons">
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    <button type="button" id="clear-form">Clear</button>
+    <button type="button" id="generate-html">Generate HTML</button>
+    <button type="button" id="generate-json">Generate JSON</button>
+    <button type="button" id="generate-xml">Generate XML</button>
+</div>
+
+        </form>
+    </main>
+
+    <div data-include="components/footer.html"></div>
+    <script src="scripts/HTMLInclude.min.js"></script>
+    <script src="scripts/introduction.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+</body>
+</html>

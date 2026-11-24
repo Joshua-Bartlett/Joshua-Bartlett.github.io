@@ -1,0 +1,85 @@
+{
+    "firstName": "Joshua",
+    "middleName": "",
+    "nickname": "",
+    "lastName": "Bartlett",
+    "acknowledgment": "I understand that this is a public document and that I won't put anything here I wouldn't want anyone to see.",
+    "acknowledgmentDate": "8/23/26",
+    "prettyNameDivider": "|",
+    "adjectives": "Jolly",
+    "animal": "Bee",
+    "img": "images/IMG_small0849.jpg",
+    "pictureAlt": "Joshua Bartlett at Machu Picchu",
+    "caption": "Machu Picchu 2025",
+    "personalInfo": {
+        "statement": "My name is Joshua Bartlett and I am 19 years old and currently studying computer science here at UNCC. I enjoy hanging out with friends and family, playing video games, and going to theme parks. I am also a lifeguard for UNCC UREC. I am excited to learn front end web development in this course.",
+        "personalBackground": "Born in New Hampshire. Moved to NC when I was four years old and grew up here.",
+        "professionalBackground": "I have been a lifeguard for four years at a pool in my hometown and now the UREC pool here.",
+        "academicBackground": "Computer science major, Sophomore.",
+        "primaryWorkComputer": "Asus ROG Strix G16.",
+        "primaryWorkLocation": "Atkins Library.",
+        "alternateComputerLocation": "Laptop borrowed from school, used in my dorm room."
+    },
+    "courses": [
+        {
+            "department": "MATH",
+            "courseNumber": "1242",
+            "courseTitle": "Calculus 2",
+            "reasonForTaking": "Required for my major."
+        },
+        {
+            "department": "ITSC",
+            "courseNumber": "3160",
+            "courseTitle": "Database Design and Implementation",
+            "reasonForTaking": "Required for my major."
+        },
+        {
+            "department": "ITIS",
+            "courseNumber": "3135",
+            "courseTitle": "Front End Development",
+            "reasonForTaking": "Required for my major."
+        },
+        {
+            "department": "CTCM",
+            "courseNumber": "2530",
+            "courseTitle": "Critical Thinking and Communication",
+            "reasonForTaking": "Required gen ed."
+        },
+        {
+            "department": "ITSC",
+            "courseNumber": "2181",
+            "courseTitle": "Introduction to Computer Systems",
+            "reasonForTaking": "Required for my major."
+        }
+    ],
+    "quote": "“I am not in danger, Skyler. I am the danger. A guy opens his door and gets shot, and you think that of me? No. I am the one who knocks!”",
+    "quoteAuthor": "Walter White (Breaking Bad)",
+    "funnyItem": "I am a big fan of theme parks and roller coasters.",
+    "somethingToShare": "",
+    "footerLinks": [
+        {
+            "label": "CLT Website",
+            "url": "https://webpages.charlotte.edu/jbartl18"
+        },
+        {
+            "label": "GitHub.io",
+            "url": "https://joshua-bartlett.github.io/"
+        },
+        {
+            "label": "GitHub",
+            "url": "https://github.com/Joshua-Bartlett/Joshua-Bartlett.github.io"
+        },
+        {
+            "label": "FreeCodeCamp",
+            "url": "https://www.freecodecamp.org/joshuabartlett"
+        },
+        {
+            "label": "Codecademy",
+            "url": "https://www.codecademy.com/profiles/JoshuaBartlett"
+        },
+        {
+            "label": "LinkedIn",
+            "url": "https://www.linkedin.com/in/joshuabartlett204/"
+        }
+    ]
+}

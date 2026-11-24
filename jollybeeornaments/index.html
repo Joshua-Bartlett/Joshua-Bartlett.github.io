@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jolly Bee Ornaments | Make Christmas Personal</title>
+
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" type="image/png" href="images/favicon2.png">
+
+    <script src="scripts/main.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div data-include="components/header.html"></div>
+
+    <main>
+
+        <!--
+            Layout explanation:
+            Div elements group related content for styling and layout.
+            Classes allow CSS to style repeated elements consistently.
+            IDs identify individual sections and interactive elements
+            so JavaScript can locate and update them.
+        -->
+
+        <!-- Home Section -->
+        <section id="home">
+            <div class="hero">
+                <div class="hero-content">
+                    <h2 class="section-title">Make Christmas Personal</h2>
+
+                    <p>
+                        Celebrate the people, pets, and memories that make
+                        Christmas special with personalized ornaments from
+                        Jolly Bee Ornaments.
+                    </p>
+
+                    <p>
+                        Our ornaments are designed to bring a personal touch
+                        to your Christmas tree and help make every holiday
+                        season a little more memorable.
+                    </p>
+                </div>
+                <!-- inline styles-->
+                <div class="hero-image">
+                    <img src="images/JollyBeeOrna.png" style="max-width: 300px;"
+                         alt="Jolly Bee personalized Christmas ornament">
+                </div>
+            </div>
+
+            <div class="home-intro">
+                <h3>A Little Something Special</h3>
+
+                <p>
+                    Every Christmas tree tells a story. Our customizable
+                    ornaments help you celebrate that story with names,
+                    photos, special dates, and meaningful messages.
+                </p>
+
+                <p>
+                    Whether you are shopping for family, friends, or yourself,
+                    Jolly Bee Ornaments makes it easy to create a decoration
+                    worth bringing out year after year.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about" hidden>
+            <h2 class="section-title">About Jolly Bee Ornaments</h2>
+
+            <p>
+                Jolly Bee Ornaments was created to make Christmas decorations
+                more personal and meaningful. We believe that the best
+                ornaments celebrate the people, pets, and memories that make
+                the holiday season special.
+            </p>
+
+            <p>
+                Our goal is to provide customers with unique decorations
+                that can become part of their family's Christmas traditions.
+                Each ornament offers an opportunity to remember a special
+                moment and bring a little extra joy to the holidays.
+            </p>
+
+            <img src="images/custom.webp"
+                 alt="Custom Christmas ornament design">
+        </section>
+
+
+        <!-- Collection Section -->
+        <section id="collection" hidden>
+            <h2 class="section-title">Our Ornament Collection</h2>
+
+            <p>
+                Explore our selection of personalized Christmas ornaments.
+                From family keepsakes to photo decorations, there is something
+                special for every Christmas tree.
+            </p>
+
+            <p>
+                Our collection includes ornaments for families, couples,
+                pets, and other special occasions. Each design can help
+                celebrate a different memory or milestone.
+            </p>
+
+            <!-- Div groups the slideshow image, caption, and controls. -->
+            <div class="slideshow">
+                <h3>Featured Ornaments</h3>
+
+                <div class="slideshow-image">
+                    <img id="slideshow-image"
+                         src="images/one.webp"
+                         alt="Heart-shaped personalized Christmas ornament">
+                </div>
+
+                <p id="slideshow-caption">
+                    Heart-Shaped Ornament
+                </p>
+
+                <div class="slideshow-controls">
+                    <button type="button" id="previous-slide">
+                        Previous
+                    </button>
+
+                    <button type="button" id="next-slide">
+                        Next
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Customize Section -->
+        <section id="customize" hidden>
+            <h2 class="section-title">Customize Your Ornament</h2>
+
+            <p>
+                Make your ornament special by adding a personal message.
+                Include a name, a meaningful date, or a short holiday greeting
+                to create something unique.
+            </p>
+
+            <p>
+                Personalized ornaments make wonderful decorations and
+                thoughtful gifts. Whether you are celebrating a new family
+                member, remembering a special occasion, or sharing a holiday
+                message, you can make your ornament your own.
+            </p>
+
+            <!-- Div groups the message input and its character counter. -->
+            <div class="customize-form">
+                <label for="ornament-name">Name or Personal Message</label>
+
+                <textarea id="ornament-name"
+                          maxlength="40"
+                          rows="4"
+                          placeholder="Enter your personal message..."></textarea>
+
+                <p id="character-count">
+                    40 characters remaining
+                </p>
+            </div>
+
+            <img src="images/orny.webp"
+                 alt="Example of a personalized Christmas photo ornament">
+        </section>
+
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" hidden>
+            <h2 class="section-title">How Jolly Bee Ornaments Works</h2>
+
+            <p>
+                Creating a personalized Christmas ornament is simple.
+                Start by browsing our collection and choosing a design
+                that fits the person or memory you want to celebrate.
+            </p>
+
+            <p>
+                Once you have selected an ornament, decide how you would
+                like to personalize it. Add your preferred name, photo,
+                date, or message to create a meaningful Christmas keepsake.
+            </p>
+
+
+            <!-- Div groups the frequently asked questions together. -->
+            <div class="faq">
+                <h3>Frequently Asked Questions</h3>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question">
+                        Can I personalize my ornaments?
+                    </button>
+
+                    <p class="faq-answer" hidden>
+                        Yes! Our ornaments can be personalized with names,
+                        dates, photos, and short messages.
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question">
+                        Can I order ornaments as gifts?
+                    </button>
+
+                    <p class="faq-answer" hidden>
+                        Absolutely! Personalized ornaments make thoughtful
+                        Christmas gifts for family and friends.
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question">
+                        How long does it take to receive my ornament?
+                    </button>
+
+                    <p class="faq-answer" hidden>
+                        Production and delivery times depend on the order.
+                        We recommend ordering early during the holiday season.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="scripts/HTMLInclude.min.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+</body>
+</html>

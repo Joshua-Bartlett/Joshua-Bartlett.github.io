@@ -1,24 +1,84 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inventory</title>
-    <link rel="stylesheet" href="styles/coursestyles.css">
-    <link rel="icon" type="image/png" href="images/favicon2.png">
+
+    <title>Joshua Bartlett's Jolly Bee | ITIS3135 | Book Inventory</title>
+
+    <link rel="icon" href="images/favicon2.png">
+    <link rel="stylesheet" href="styles/default.css">
+
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
+
 <body>
+    <!--div-->
+    <!--id-->
+    <div data-include="components/header.html"></div>
 
-<div data-include="components/header.html"></div>
+    <main>
+        <!-- Inline styling centers the heading and keeps the bee image beside the text. -->
+        <h2 style="text-align: center;">
+            Book Inventory
+            <img src="images/bee.png" alt="Jolly Bee mascot"
+            style="width: 45px; height: auto; vertical-align: middle;">
+        </h2>
 
-<div class="box">
-    <h2>Inventory</h2>
-    <p>This page will contain my Inventory page.</p>
-</div>
+        <div class="box2">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Author</th>
+                        <th>Category</th>
+                        <th>Status</th>
+                        <th>Rate</th>
+                    </tr>
+                </thead>
 
-<div data-include="components/footer.html"></div>
+                <tbody>
+                    <tr class="read">
+                        <td>The Great Gatsby</td>
+                        <td>F. Scott Fitzgerald</td>
+                        <td>Classic</td>
+                        <td><span class="status">Read</span></td>
+                        <td><span class="rate three"><span></span><span></span><span></span></span></td>
+                    </tr>
 
-<script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
-<script src="scripts/HTMLInclude.min.js"></script>
+                    <tr class="read">
+                        <td>To Kill a Mockingbird</td>
+                        <td>Harper Lee</td>
+                        <td>Fiction</td>
+                        <td><span class="status">Read</span></td>
+                        <td><span class="rate two"><span></span><span></span><span></span></span></td>
+                    </tr>
+
+                    <tr class="to-read">
+                        <td>1984</td>
+                        <td>George Orwell</td>
+                        <td>Dystopian</td>
+                        <td><span class="status">To Read</span></td>
+                        <td><span class="rate"><span></span><span></span><span></span></span></td>
+                    </tr>
+
+                    <tr class="in-progress">
+                        <td>The Hobbit</td>
+                        <td>J.R.R. Tolkien</td>
+                        <td>Fantasy</td>
+                        <td><span class="status">In Progress</span></td>
+                        <td><span class="rate"><span></span><span></span><span></span></span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="scripts/HTMLInclude.min.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
 </body>
 </html>
