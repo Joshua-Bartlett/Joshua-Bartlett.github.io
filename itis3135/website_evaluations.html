@@ -1,22 +1,33 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website Evaluations | Joshua Bartlett Designs</title>
+    <title>Joshua Bartlett's Jolly Bee | ITIS3135 | Website Evaluations</title>
     <link rel="stylesheet" href="styles/default.css">
     <link rel="icon" href="images/favicon2.png">
+
+    <!-- Accumulus validation script -->
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
+    <!-- This div is required for HTMLInclude to load the shared header component. -->
     <div data-include="components/header.html"></div>
 
     <main>
         <h2 style="text-align: center">Website Evaluations</h2>
-        <p style="text-align:center">These websites are being evaluated for the CRAP web design princples: Contrast, Repetition, Alignment, and Proximity.</p>
 
-        <div class="box2">
+        <!-- These inline styles center the heading and introductory paragraph to match the page layout. -->
+        <p style="text-align: center">
+            These websites are being evaluated for the CRAP web design principles:
+            Contrast, Repetition, Alignment, and Proximity.
+        </p>
+
+        <!-- Each box2 class keeps the website evaluations visually grouped and consistently styled. -->
+        <!-- Each section separates one evaluated website and its CRAP principles from the other evaluation. -->
+        <section class="box2">
             <h3>
                 <a href="https://www.apple.com/" target="_blank" rel="noopener noreferrer">
                     Apple
@@ -52,9 +63,9 @@
                     so it is clear which pieces of information belong together.
                 </li>
             </ul>
-        </div>
+        </section>
 
-        <div class="box2">
+        <section class="box2">
             <h3>
                 <a href="https://www.craigslist.org/" target="_blank" rel="noopener noreferrer">
                     Craigslist
@@ -94,11 +105,13 @@
                     groups of content.
                 </li>
             </ul>
-        </div>
+        </section>
     </main>
 
+    <!-- This div is required for HTMLInclude to load the shared footer component. -->
     <div data-include="components/footer.html"></div>
-<script src="scripts/HTMLInclude.min.js"></script>
-<script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+    <script src="scripts/HTMLInclude.min.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
 </body>
 </html>

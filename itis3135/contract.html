@@ -1,29 +1,48 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contract</title>
+    <title>Joshua Bartlett's Jolly Bee | ITIS3135 | Contract</title>
     <link rel="stylesheet" href="styles/default.css">
     <link rel="icon" type="image/png" href="images/favicon2.png">
+
+    <!-- Accumulus validation script -->
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 <body>
 
-<div data-include="components/header.html"></div>
+    <!-- This div is required for HTMLInclude to load the shared header component. -->
+    <div data-include="components/header.html"></div>
 
-<div class="box">
-    <p>I, JOSHUA, BARTLETT agree to abide by the terms of the course contract in my FALL 2026, Front End Web Development with my instructor, Professor D.I. von Briesen.
+    <!-- The box class keeps the contract content styled consistently with the other pages. -->
+    <main class="box">
+        <h2>Contract</h2>
 
-I understand that all work that I do on publicly available online tools will be available to the world and will not put information there that is inappropriate for schoolwork, or that I wish to keep private. I also understand that it is my work that counts for attendance, not logins or showing up for class.
+        <p>
+            I, <a href="introduction.html">Joshua Bartlett</a>, agree to abide by the terms of the course contract in my Fall 2026 Front End Web Development course with my instructor, Professor D.I. von Briesen.
+        </p>
 
-As such, failure to turn in assignments may show as absences. I also understand that given the structure and content of this class it’s possible to find many examples online or even view my classmates’ code directly. I swear that I will only use these resources to learn and will not cut and paste code except where I have properly given credit and never from my classmates.
+        <p>
+            I understand that all work that I do on publicly available online tools will be available to the world and will not put information there that is inappropriate for schoolwork, or that I wish to keep private.
+        </p>
 
-Signed: Joshua, Bartlett - 9/13/2026</p>
-</div>
+        <p>
+            I also understand that it is my work that counts for attendance, not logins or showing up for class. As such, failure to turn in assignments may show as absences.
+        </p>
 
-<div data-include="components/footer.html"></div>
+        <p>
+            I understand that given the structure and content of this class it is possible to find many examples online or even view my classmates' code directly. I swear that I will only use these resources to learn and will not cut and paste code except where I have properly given credit and never from my classmates.
+        </p>
 
-<script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
-<script src="scripts/HTMLInclude.min.js"></script>
+        <p>Signed: <em>Joshua Bartlett - September 13, 2026</em></p>
+    </main>
+
+    <!-- This div is required for HTMLInclude to load the shared footer component. -->
+    <div data-include="components/footer.html"></div>
+
+    <script src="scripts/HTMLInclude.min.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
 </body>
 </html>

@@ -16,6 +16,7 @@
 
 /* General Styles */
 
+
 * {
     box-sizing: border-box;
 }
@@ -232,4 +233,19 @@ footer {
     nav a {
         text-align: center;
     }
+}
+
+
+.centered {
+    text-align: center !important;
+}
+
+figure.centered img {
+    display: block;
+    margin: 0 auto;
+}
+
+h6 {
+    font-size: 32px;
+    white-space: nowrap;
 }

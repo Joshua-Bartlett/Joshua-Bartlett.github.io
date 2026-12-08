@@ -27,12 +27,12 @@ async function loadIntroductions() {
 
         // Display the student's mascot.
         const mascot = document.createElement("p");
-        mascot.textContent = "Mascot: " + (student.mascot || "Not provided");
-        card.appendChild(mascot);
+        mascot.textContent = "Mascot: " + student.adjectives + " " + student.animal;
 
         // Display the student's quote.
         const quote = document.createElement("p");
-        quote.textContent = student.quote || "No quote provided";
+        quote.textContent = student.quote ? '"' + student.quote + '"' : "No quote provided";
+        quote.style.fontStyle = "italic";
         card.appendChild(quote);
 
         // Display the quote's author.
@@ -53,5 +53,7 @@ async function loadIntroductions() {
 }
 
 loadIntroductions().catch(function(error) {
+    const container = document.getElementById("class-container");
+    container.textContent = "Error loading introductions: " + error.message;
     console.error("Error loading introductions:", error);
 });

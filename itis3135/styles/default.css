@@ -459,3 +459,33 @@ span[class~="three"] span {
     display: block;
     margin: 10px auto;
 }
+
+h6 {
+    font-size: 32px;
+    white-space: nowrap;
+}
+
+/* Arranges student introduction cards in two columns. */
+#class-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+/* Styles each student's introduction card. */
+.student-card {
+    padding: 20px;
+    border: 2px solid #e5c75b;
+    border-radius: 12px;
+    background-color: rgb(245, 242, 242);
+    text-align: center;
+}
+
+/* Displays one student card per row on smaller screens. */
+@media (max-width: 700px) {
+    #class-container {
+        grid-template-columns: 1fr;
+    }
+}
