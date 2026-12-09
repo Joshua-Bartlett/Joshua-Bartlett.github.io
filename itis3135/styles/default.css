@@ -489,3 +489,59 @@ h6 {
         grid-template-columns: 1fr;
     }
 }
+
+/* Playing cards layout */
+#playing-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.cards-heading {
+    width: 100%;
+    text-align: center;
+}
+
+/* Card appearance and positioning */
+.card {
+    display: flex;
+    justify-content: space-between;
+    width: 180px;
+    height: 260px;
+    padding: 12px;
+    box-sizing: border-box;
+    background-color: #fff8dc;
+    border: 3px solid #d6a900;
+    border-radius: 12px;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.2);
+    color: #333;
+}
+
+/* Left corner of each card */
+.left {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+}
+
+/* Center artwork of each card */
+.middle {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 28px;
+    color: #b8860b;
+}
+
+/* Right corner of each card */
+.right {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-end;
+    transform: rotate(180deg);
+}

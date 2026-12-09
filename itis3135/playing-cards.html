@@ -10,33 +10,96 @@
     <link rel="icon" href="images/favicon2.png">
     <link rel="stylesheet" href="styles/default.css">
 
+    <style>
+        /* The playing-cards ID arranges all six cards in centered rows. */
+        #playing-cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        /* The heading takes up the full row above the cards. */
+        .cards-heading {
+            width: 100%;
+            text-align: center;
+        }
+
+        /* The card class gives every card the same size and appearance. */
+        .card {
+            display: flex;
+            justify-content: space-between;
+            width: 180px;
+            height: 260px;
+            padding: 12px;
+            box-sizing: border-box;
+            background-color: #fff8dc;
+            border: 3px solid #d6a900;
+            border-radius: 12px;
+            box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.2);
+            color: #333;
+            font-weight: bold;
+        }
+
+        /* The left class positions the rank and suit in the upper corner. */
+        .left {
+            display: flex;
+            flex-direction: column;
+            align-self: flex-start;
+        }
+
+        /* The middle class centers the bee-themed artwork vertically. */
+        .middle {
+            display: flex;
+            flex-direction: column;
+            align-self: center;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-size: 28px;
+            color: #b8860b;
+            text-align: center;
+        }
+
+        /* The right class positions the opposite corner upside down. */
+        .right {
+            display: flex;
+            flex-direction: column;
+            align-self: flex-end;
+            transform: rotate(180deg);
+        }
+
+        /* Red suits use a red color to distinguish hearts and diamonds. */
+        .red {
+            color: #c62828;
+        }
+    </style>
+
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
 
+    <!-- This div loads the shared website header using HTMLInclude. -->
     <div data-include="components/header.html"></div>
 
     <main id="playing-cards">
 
-        <h2 class="cards-heading">
-        Playing Cards
-    <img src="images/bee.png" alt="Jolly Bee mascot">
-        </h2>
+        <h2 class="cards-heading">Playing Cards</h2>
 
-        <!-- The playing-cards id identifies the card area. Each card div uses left, middle, and right classes to arrange its contents. -->
-
+        <!-- Each card uses three divs to position its rank, artwork, and suit. -->
+<!--Each card has its own class depending on where it is positioned-->
         <div class="card">
             <div class="left">
                 <span>A</span>
                 <span>♠</span>
             </div>
-
             <div class="middle">
-                <span>♠</span>
+                <span>🐝</span>
                 <span>ACE</span>
+                <span>♠</span>
             </div>
-
             <div class="right">
                 <span>A</span>
                 <span>♠</span>
@@ -44,41 +107,89 @@
         </div>
 
         <div class="card">
-            <div class="left">
+            <div class="left red">
                 <span>K</span>
                 <span>♥</span>
             </div>
-
-            <div class="middle">
+            <div class="middle red">
+                <span>👑</span>
+                <span>KING BEE</span>
                 <span>♥</span>
-                <span>KING</span>
             </div>
-
-            <div class="right">
+            <div class="right red">
                 <span>K</span>
                 <span>♥</span>
             </div>
         </div>
 
         <div class="card">
+            <div class="left red">
+                <span>Q</span>
+                <span>♦</span>
+            </div>
+            <div class="middle red">
+                <span>🍯</span>
+                <span>QUEEN BEE</span>
+                <span>♦</span>
+            </div>
+            <div class="right red">
+                <span>Q</span>
+                <span>♦</span>
+            </div>
+        </div>
+
+        <div class="card">
             <div class="left">
-                <span>Q</span>
-                <span>♦</span>
+                <span>J</span>
+                <span>♣</span>
             </div>
-
             <div class="middle">
-                <span>♦</span>
-                <span>QUEEN</span>
+                <span>🌼</span>
+                <span>JACK BEE</span>
+                <span>♣</span>
             </div>
-
             <div class="right">
-                <span>Q</span>
-                <span>♦</span>
+                <span>J</span>
+                <span>♣</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="left red">
+                <span>10</span>
+                <span>♥</span>
+            </div>
+            <div class="middle red">
+                <span>🐝</span>
+                <span>HONEY</span>
+                <span>🐝</span>
+                <span>♥</span>
+            </div>
+            <div class="right red">
+                <span>10</span>
+                <span>♥</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="left">
+                <span>★</span>
+                <span>J</span>
+            </div>
+            <div class="middle">
+                <span>🤡</span>
+                <span>JOLLY BEE</span>
+                <span>★</span>
+            </div>
+            <div class="right">
+                <span>★</span>
+                <span>J</span>
             </div>
         </div>
 
     </main>
 
+    <!-- This div loads the shared website footer using HTMLInclude. -->
     <div data-include="components/footer.html"></div>
 
     <script src="scripts/HTMLInclude.min.js"></script>
